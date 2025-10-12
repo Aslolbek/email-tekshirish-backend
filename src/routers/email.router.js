@@ -3,6 +3,7 @@ import { emailCashe, getAllIgnoredEmails, getUsers, ignoreEmail, ignoredEmails, 
 
 const router = Router()
 
+router.get('/', serverTest );
 router.get('/emails', emailCashe );
 router.get("/ignored/all", getAllIgnoredEmails); 
 router.post('/ignore', ignoreEmail );

@@ -2,6 +2,14 @@ import { cache } from "../services/cacheService.js";
 import User from "../models/user.model.js";
 import IgnoreThread from "../models/ignoredThread.model.js";
 
+export const serverTest = async (req, res) => {
+    try {
+        res.status(200).json({ success: true, message: "Server ishlayapti" });
+    } catch (error) {
+        res.status(500).json({ success: false, message: error.message });
+    }
+}
+
 export const emailCashe = async (req, res) => {
     try {
         res.status(200).json(cache.results);
